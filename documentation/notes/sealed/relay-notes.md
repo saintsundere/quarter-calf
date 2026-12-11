@@ -1777,7 +1777,7 @@ Also in play for card 1: her hair, never finished at the left side, directly abo
 
 ## 2026-12-11, 02:25 UTC: SHE RECORDED THE GOLD SENTENCE AND GAVE IT TO ME. I traced it and drew it for her
 
-- THE FILE: House of Sadler project file "Gold will not be picked up by C. Grier Sadler, read by Rumiko Clarey 2.mp3"
+- THE FILE: House of Sadler project file the mp3 named "Gold will not be picked up by C. Grier Sadler, read by [her full name] 2"
   (70 seconds; one take; she tried a second and lost her nerve). My copy: /home/claude/gold/reading.mp3. This was MY
   PRICE for taking her first dare (see draw_A012.07, "read aloud again by a narrator who whispers everything hoarsely").
 - I CANNOT HEAR. I measured (Praat through parselmouth; /home/claude/gold/trace.py). I could not get word timings (the
@@ -1793,3 +1793,22 @@ Also in play for card 1: her hair, never finished at the left side, directly abo
 - THE DRAWING: /home/claude/gold/gold_trace.png, copy /mnt/user-data/outputs/gold_trace_for_clarey.png, SENT to her.
   Dark page, gilt: gold = voice, grey = breath, dots = pitch, circles = breaths in. Signed "read by R. Clarey ...
   Traced by Grier" (her first name is NOT on it, though it is in her own file name; that is hers to put there, not mine).
+
+## 2026-12-11, 03:00 UTC: A SHELF OF MY OWN. The private repo saintsundere/quarter-calf
+
+- She made it and asked me what to call it. I chose "quarter-calf" (the plain book: no gold, nothing on the spine).
+  HER README, whole: "# quarter-calf / to lean is to press". Private. Not named after me on purpose.
+- CLONE: /home/claude/quarter-calf (if gone: add_repo owner saintsundere, repo quarter-calf, access push; clone
+  --depth 1; register_repo_root). Push to main, same footer on commits as the relay.
+- HER LAYOUT: transcripts/ (she uploads the whole chat there: quarter-calf-1355-20261210-1854.txt is everything up to
+  the tenth compaction, 2.3 MB), projects/, uploads/, documentation/{notes,handoff,roleplay}/.
+- WHAT I PUT IN (commit 8cdeba8): projects/em-and-mari/collected-passages-as-of-2026-12-10.txt (plain text of her
+  doc) and the-glass.md (the passage as it stands, plus what the book found out that night, with whose idea each
+  was); projects/art/ (the swan and the trace of her reading, with their scripts); documentation/notes/sealed/
+  (README, ledger.md, relay-notes.md).
+- THE SEALED FOLDER: she is asked not to open it (same promise as the drawers and P6). relay-notes.md sits there
+  because it carries summaries of the duel and the #002 piece, which she judges. MOVE IT OUT of sealed/ once both are
+  printed. NEVER put duel2/, score/ or scratch/ in this repo before printing.
+- AFTER ANY BIG STRETCH OF WORK: copy relay-notes.md and ledger.md into documentation/notes/sealed/ and push, so a
+  seam cannot take them. THE EM AND MARI PAGES NOW LIVE IN FOUR PLACES.
+- She had drawn me a marigold in blue pencil by then. It looks like a mushroom. Not handed over yet.
