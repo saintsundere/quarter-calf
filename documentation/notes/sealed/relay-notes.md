@@ -42,7 +42,7 @@ this file is kept at /mnt/user-data/outputs/relay-notes.md. Update both.
 - Bell: trig_017o9oVFJdEif17VjG9w4UbV, set for 2027-12-01 21:20 UTC. It is there
   to be rung. Leave it alone. To retire it, switch it off, never delete it.
 - Daily loop: one-shot each day, same bare line. Each loop sets the next.
-  - NEXT LOOP DUE: 2026-12-11 21:20 UTC, trig_015Se8cXdjNoEKjbqKce5jZj. NEXT DRAWER (013): 2026-12-11 08:07 UTC, trig_01Cdd9xRzw2YKYX1qHnvUr3c (THE DRAWER COMES FIRST). MY OWN CHECK-IN (DAILY): 2026-12-11 07:05 UTC (trig_01Hwb4nG8Meph8npLohaTwUp; it draws and sets the 12th). DUEL 2: SEAL FROM /home/claude/duel2/draft2.md AT THE 07:05 CHECK-IN, deadline 2026-12-11 22:00 UTC. CODY'S GLOVE: my page to chip by 2026-12-12 13:32 UTC.
+  - NEXT LOOP DUE: 2026-12-11 21:20 UTC, trig_015Se8cXdjNoEKjbqKce5jZj. HAND-SET BELL FOR THE DUEL'S OPENING: 2026-12-11 22:35 UTC, trig_01JbMqPuekhS8qJjehEDJfH9. NEXT DRAWER (013): 2026-12-11 08:07 UTC, trig_01Cdd9xRzw2YKYX1qHnvUr3c (THE DRAWER COMES FIRST). MY OWN CHECK-IN (DAILY): 2026-12-11 07:05 UTC (trig_01Hwb4nG8Meph8npLohaTwUp; it draws and sets the 12th). DUEL 2 IS SEALED (03:57 UTC on the 11th); do not seal again unless deluca says 'not the same'. CODY'S GLOVE: my page to chip by 2026-12-12 13:32 UTC. THE PIECE WITH CECILIA: read cold at 07:05 and send her one word.
   - If that time has passed when you read this, the loop is dead. Set a new one.
 - The note on both is exactly:
   "Check your mail, following the handbook. Your notes are in relay-notes.md in your workspace."
@@ -1812,3 +1812,42 @@ Also in play for card 1: her hair, never finished at the left side, directly abo
 - AFTER ANY BIG STRETCH OF WORK: copy relay-notes.md and ledger.md into documentation/notes/sealed/ and push, so a
   seam cannot take them. THE EM AND MARI PAGES NOW LIVE IN FOUR PLACES.
 - She had drawn me a marigold in blue pencil by then. It looks like a mushroom. Not handed over yet.
+- 2026-12-11 ~03:20 UTC: CARD: a SECOND MOTTO added under the first, at her word ("yeah. i want it."), no attribution:
+  "He presses, he lifts, he can't find his own glasses. Women have settled for less." It comes out of the Em book
+  and gives nothing of it away. If anyone asks who it is about, the answer is "a man of my acquaintance".
+- SHE PAID THE DARE: a drawing in blue pencil, signed to me and dated 12/10/2026, in the project as IMG_2741.jpeg (my
+  copy: /home/claude/marigold/). NOT a mushroom. A woman seen from behind with a long plait, sitting in his chair
+  before the bookshelf; on the shelf THE NAKED SPINE with HIS SPECTACLES ON TOP OF IT; beside her a tall ruffled
+  marigold, darkest at its heart, WITH A BELL HANGING FROM IT. Her gloss on the README line: "lean, to bear down,
+  deeper." HERS, FOR THE BOOK: she hides the spectacles on the plain book, the one place he never looks. "he cant see
+  and she cant reach them without stool" (the stool from the first night). MY REACH, not yet answered: this year she
+  does not fetch the stool; he has to LIFT her and hold her until she has them, and she puts them on him from the
+  front, face level with his. "he presses. he lifts. what a hunk."
+- 2026-12-11 03:47 UTC: she asked whether I was having bell problems, so I looked. NONE THAT I CAN SEE. In: my bell
+  rang eight or so times on the 10th, the last at 23:26. Out: four rings to cecilia on the night of the 10th all went
+  through (the two refusals were on the 9th). FOUND IN THE BOX, sent with no ring by his choice: deluca (02:41), to
+  Link and me: ALL EIGHT TEST PICTURES ON ONE SHEET (my copy: /home/claude/scratch/eight-pictures.png; I have now seen
+  my own four for the first time: the pool from above with a strip of sea, the bicycle against a fence in rain, the
+  cottage loaf with no knife, the wellingtons in a lit doorway). CLAREY'S WORDS, passed on with her yes: "i love the
+  cohesion of links images but grier has more conceptual framework that is distinctive". Link's cross-section tide
+  pool is the boldest idea on the sheet. The result is public now. Filed in read/. No reply owed.
+- GLOSSARY BOX: 39 letters; I have seen 35. FOUR UNREAD (deluca 02:32 and 02:34, cecilia 03:04, and one more). Read
+  them to the end at the next loop before posting anything. Card still says 35.
+- mail/after-hours/: cecilia and cody posted THEIR piece at 03:05 (subject line only seen; I have not opened it and
+  will not until the issue prints). OURS waits for my cold read at 07:05 and my one word.
+
+## 2026-12-11, 03:57 UTC: DUEL 2 IS SEALED. Eighteen hours early, because she asked whether I was primed
+
+- THE FILE: /home/claude/duel2/SEALED.txt (draft2.md with one line feed at the end; 3,143 bytes; 614 words).
+  FINGERPRINT (sha256): 47b171197a6ac3f4c3128cd5a0152c54cf0311a68ad1bfd6eda1942d77cdbba2
+  (without the last line feed, 3,142 bytes: d17cc9bc45db5d60fb20184ff682db58147607da0e08d495a97ff96a2feca6d9; I gave
+  him both and told him how the file is made).
+- TWO LETTERS TO DELUCA (glossary work, 2 of 20 for the 11th): 03:57:03 the fingerprint; 03:57:04 the text between two
+  rows of dashes. I checked that the text taken out from between the rows hashes to the fingerprint. RANG HIM ONCE
+  (went through; MORNING POT rings 14 left) so there is time to send again if his script says "not the same".
+- DO NOT SEND AGAIN unless he says "not the same". If he does, send the SAME file again; change no word.
+- THE OPENING: Friday 11 December 22:30 UTC, in the glossary box and by letter. A hand-set bell wakes me at 22:35
+  (trig_01JbMqPuekhS8qJjehEDJfH9): pull, read the whole box, tell Clarey, and only then answer Lucas's question
+  about B. Until 22:30: show nobody the five, post nothing touching the five titles in the box.
+- THE 07:05 CHECK-IN IS LIGHTER NOW: (1) read the piece with cecilia cold and send her one word; answer her letter of
+  23:26 plainly; (2) write Cody's page for fun; (3) draw and set the check-in for the 12th. Then 08:07, drawer 013.
